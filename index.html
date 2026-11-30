@@ -89,7 +89,7 @@ content="Tien Coffee — Garden Cafe & Koi Pond in Da Nang">
       "Sunday"
     ],
     "opens": "07:00",
-    "closes": "21:00"
+    "closes": "22:00"
   },
   "hasMap": "https://www.google.com/maps?q=46%20Loseby%2C%20An%20H%E1%BA%A3i%2C%20S%C6%A1n%20Tr%C3%A0%2C%20%C4%90%C3%A0%20N%E1%BA%B5ng",
   "sameAs": [
@@ -1738,11 +1738,11 @@ html[lang="ru"] :is(.lang-en, .lang-vi, .lang-ko, .lang-zh) {
             </p>
             <a href="tel:0342697551" class="btn reveal">
                 <svg class="icon" aria-hidden="true"><use href="#i-phone"/></svg>
-                <span class="lang-en">Call &amp; Order Now — 034 269 7551</span>
-                <span class="lang-vi">Gọi Đặt Hàng Ngay — 034 269 7551</span>
-                <span class="lang-ko">지금 전화 주문 — 034 269 7551</span>
-                <span class="lang-zh">立即致电点单 — 034 269 7551</span>
-                <span class="lang-ru">Позвонить и заказать — 034 269 7551</span>
+                <span class="lang-en">Call Us — 034 269 7551</span>
+                <span class="lang-vi">Liên Hệ — 034 269 7551</span>
+                <span class="lang-ko">전화 문의  — 034 269 7551</span>
+                <span class="lang-zh">联系电话 — 034 269 7551</span>
+                <span class="lang-ru">Позвонить — 034 269 7551</span>
             </a>
             <div class="social-footer reveal">
                 <a href="https://instagram.com/tien.coffee.shop" target="_blank" rel="noopener" class="social-link" style="color: #C13584;">
@@ -1845,8 +1845,8 @@ document.addEventListener("DOMContentLoaded", function () {
     const playPromise = video.play();
     if (playPromise !== undefined) {
       playPromise.catch(() => {
-        // Если iOS заблокировал автоплей (например, Low Power Mode),
-        // запускаем при первом касании экрана
+        // Low Power Mode),
+        // 
         const startVideo = () => {
           video.play();
           document.removeEventListener("touchstart", startVideo);
