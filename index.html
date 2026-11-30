@@ -862,8 +862,9 @@ html[lang="ru"] :is(.lang-en, .lang-vi, .lang-ko, .lang-zh) {
 
         <div class="topbar-actions">
             <div class="lang-switch" role="group" aria-label="Language">
+                   <button class="lang-btn active" type="button" data-lang="vi" onclick="setLang('vi')" aria-pressed="true">VN</button>         
                 <button class="lang-btn" type="button" data-lang="en" onclick="setLang('en')" aria-pressed="false">EN</button>
-                <button class="lang-btn active" type="button" data-lang="vi" onclick="setLang('vi')" aria-pressed="true">VN</button>
+        
                 <button class="lang-btn" type="button" data-lang="ko" onclick="setLang('ko')" aria-pressed="false">KR</button>
                 <button class="lang-btn" type="button" data-lang="zh" onclick="setLang('zh')" aria-pressed="false">CN</button>
                 <button class="lang-btn" type="button" data-lang="ru" onclick="setLang('ru')" aria-pressed="false">RU</button>
@@ -1695,11 +1696,11 @@ html[lang="ru"] :is(.lang-en, .lang-vi, .lang-ko, .lang-zh) {
                 <svg class="icon" aria-hidden="true"><use href="#i-ext"/></svg>
             </p>
             <p class="map-note reveal" style="color: var(--accent-olive); font-weight: 600;">
-                <span class="lang-en">Open Daily: 07:00 – 21:00</span>
-                <span class="lang-vi">Giờ mở cửa: 07:00 – 21:00 (Hàng ngày)</span>
-                <span class="lang-ko">영업시간: 07:00 – 21:00 (매일 운영)</span>
-                <span class="lang-zh">营业时间：07:00 – 21:00（每日营业）</span>
-                <span class="lang-ru">Ежедневно: с 07:00 до 21:00</span>
+                <span class="lang-en">Open Daily: 07:00 – 22:00</span>
+                <span class="lang-vi">Giờ mở cửa: 07:00 – 22:00 (Hàng ngày)</span>
+                <span class="lang-ko">영업시간: 07:00 – 22:00 (매일 운영)</span>
+                <span class="lang-zh">营业时间：07:00 – 22:00（每日营业）</span>
+                <span class="lang-ru">Ежедневно: с 07:00 до 22:00</span>
             </p>
             <div class="map-container reveal">
                 <iframe
@@ -1779,7 +1780,9 @@ html[lang="ru"] :is(.lang-en, .lang-vi, .lang-ko, .lang-zh) {
        class="social-link"
        style="color: #000000;"
        aria-label="Threads">
-        Threads
+                <svg class="icon icon-filled" aria-hidden="true">
+            <use href="#i-threads"/>
+        </svg> Threads
     </a>
 
 </div>
